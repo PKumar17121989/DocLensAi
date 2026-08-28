@@ -1,0 +1,12 @@
+streamlit
+google-genai
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+pypdf
+plotly
+pandas
+reportlab
+torch
+torchvision
